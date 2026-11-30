@@ -39,7 +39,11 @@ export async function TestimonialCards() {
   const stories = await getClientStories();
 
   return (
-    <div className="mt-8 grid gap-4 sm:mt-10 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <div
+      className={`mt-8 grid gap-4 sm:mt-10 sm:gap-5 md:grid-cols-2 ${
+        stories.length >= 3 ? "lg:grid-cols-3" : ""
+      }`}
+    >
       {stories.map((item, index) => {
         const highlighted = Boolean(item.highlight);
         const visual = accents[item.accent ?? "blue"];

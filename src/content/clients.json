@@ -29,7 +29,17 @@
       "active": true,
       "highlight": false,
       "accent": "pink",
-      "order": 3
+      "order": 1
+    },
+    {
+      "id": "ppwr-compliance",
+      "title": "MONOFIX Fast-Tracked Our EU PPWR Compliance with Outstanding Clarity and Speed",
+      "quote": "MONOFIX provided a comprehensive gap analysis against EU PPWR Article 5 and REACH obligations! They clearly identified compliance risks and documentation gaps, significantly reducing the time spent chasing on suppliers. Their independent review gave us a clear action plan, detailed reports, and supplier scorecards, enabling a proactive approach to address gaps before regulatory reporting deadlines with absolute confidence!",
+      "role": "Martin Settle, Packaging Sustainability, Vestacy UK.",
+      "active": true,
+      "highlight": false,
+      "accent": "blue",
+      "order": 2
     }
   ]
 }

@@ -347,6 +347,12 @@ export const testimonials = [
       "Over the past year, MONOFIX has become a valuable extension of our R&D and Quality teams, combining deep technical expertise with practical execution, helping resolve complex challenges on the ground across multiple countries, through both their experience and extensive network. What sets MONOFIX apart is their ability to… consistently bring solutions, not just recommendations.",
     role: "Kuvendren Pillay, Sr. R&D Director EVERMARK",
   },
+  {
+    title: "MONOFIX Fast-Tracked Our EU PPWR Compliance with Outstanding Clarity and Speed",
+    quote:
+      "MONOFIX provided a comprehensive gap analysis against EU PPWR Article 5 and REACH obligations! They clearly identified compliance risks and documentation gaps, significantly reducing the time spent chasing on suppliers. Their independent review gave us a clear action plan, detailed reports, and supplier scorecards, enabling a proactive approach to address gaps before regulatory reporting deadlines with absolute confidence!",
+    role: "Martin Settle, Packaging Sustainability, Vestacy UK.",
+  },
 ];
 
 /** Client names for the testimonials ticker. Text only — no logos. */
